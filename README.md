@@ -47,7 +47,7 @@ Use DroidKit's built-in controls to manage devices, or open Terminal to run comm
 - Use your phone to navigate Android TV, type in multiple languages, and adjust the volume.
 - Monitor CPU and memory in real time, take screenshots, check storage usage, and run diagnostics.
 
-This repository includes connection guides, FAQs, release notes, and ways to send feedback.
+You'll find connection guides, release notes, and support information here. Common questions are covered in the [FAQ](https://nextaix.com/adb-help#faq).
 
 ## Complete Feature Set
 
@@ -147,7 +147,7 @@ Reach common device controls without typing each command yourself.
 - Toggle supported mobile data, Bluetooth, Wi-Fi, and NFC controls.
 - Open system settings directly.
 
-These actions depend on device support and permissions. Password input requires the known password; see the [device access FAQ](md/FAQ.md#how-do-i-unlock-my-device).
+These actions depend on device support and permissions. You need to know the password to use password input. See the [FAQ](https://nextaix.com/adb-help#faq) for questions about device access.
 
 ### System Monitoring and Diagnostics
 
@@ -242,7 +242,7 @@ Enable debugging on the TV or box, then connect to it remotely in DroidKit. Menu
 
 ## FAQ and Changelog
 
-- [Frequently asked questions](md/FAQ.md): connection help, editions, ads, privacy, and supported use cases.
+- [Frequently asked questions](https://nextaix.com/adb-help#faq): connection help, editions, ads, privacy, and supported use cases.
 - [Changelog](md/Changelog.md): published release notes and improvements.
 
 ### Learn ADB

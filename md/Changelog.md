@@ -4,7 +4,7 @@
 
 Published release notes for DroidKit and its related editions. Historical entries are preserved below; this page is not a live list of every available build.
 
-[Back to DroidKit](../README.md) · [FAQ](FAQ.md) · [ADB setup guide](ConnectADBText.md)
+[Back to DroidKit](../README.md) · [FAQ](https://nextaix.com/adb-help#faq) · [ADB setup guide](ConnectADBText.md)
 
 ## [4.0.18] 2025-11-04
 

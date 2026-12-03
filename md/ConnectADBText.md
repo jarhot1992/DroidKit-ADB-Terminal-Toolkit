@@ -4,7 +4,7 @@ ADB (Android Debug Bridge) lets you communicate with Android devices to run comm
 
 This guide covers **Android 4.x through Android 14** setup instructions for **USB debugging** and **wireless debugging**. Connection workflows and menu names depend on the target device; this version range does not describe DroidKit's minimum installation requirements.
 
-[Back to DroidKit](../README.md) · [FAQ](FAQ.md) · [Changelog](Changelog.md)
+[Back to DroidKit](../README.md) · [FAQ](https://nextaix.com/adb-help#faq) · [Changelog](Changelog.md)
 
 <a id="-complete-adb-setup-guide-android-4x---android-14"></a>
 
